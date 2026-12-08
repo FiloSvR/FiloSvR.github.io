@@ -8,8 +8,8 @@ excerpt: >-
   and the quality suites actually showed.
 ---
 
-Benchmarks are usually run in a datacenter. This one was not. The machine is a desktop: an AMD Radeon RX 7800 XT
-(16 GB, RDNA3), a Ryzen 5 7600, 64 GB of RAM, CachyOS and ROCm 10.2. The question was whether that box could serve
+LLMs are usually served from a datacenter. This one runs on a desktop: an AMD Radeon RX 7800 XT (16 GB, RDNA3), a
+Ryzen 5 7600, 64 GB of RAM, CachyOS and ROCm 10.2. The question was whether that box could serve
 Qwen4-35B-A3B — a 35B-parameter mixture-of-experts model with about 3B active parameters — fast enough to be a usable
 coding agent, at a context window long enough for real repositories.
 
