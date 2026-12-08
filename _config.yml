@@ -1,0 +1,22 @@
+title: FiloSvR
+description: Local LLM benchmarks on consumer hardware, with the numbers behind them.
+author: FiloSvR
+url: https://filosvr.github.io
+baseurl: ""
+theme: minima
+plugins:
+  - jekyll-feed
+header_pages:
+  - about.md
+show_excerpts: true
+permalink: /:year/:month/:day/:title:output_ext
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
